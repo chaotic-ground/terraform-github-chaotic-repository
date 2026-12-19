@@ -13,6 +13,10 @@ import {
   to = module.repo.github_repository.this
 }
 import {
+  id = "terraform-github-chaotic-repository:30012545"
+  to = module.repo.github_repository_ruleset.default
+}
+import {
   for_each = var.github_actions ? {} : { alerts = 0 }
   id       = "terraform-github-chaotic-repository"
   to       = module.repo.github_repository_vulnerability_alerts.this[each.value]
