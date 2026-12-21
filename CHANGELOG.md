@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/chaotic-ground/terraform-github-chaotic-repository/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+
+### Bugfixes
+
+* ignore the template a repository was created from ([#5](https://github.com/chaotic-ground/terraform-github-chaotic-repository/issues/5)) ([0cb33ef](https://github.com/chaotic-ground/terraform-github-chaotic-repository/commit/0cb33ef33b4a67571e6fe4c8619da8303f566030))
+
 ## 1.0.0 (2026-12-20)
 
 
