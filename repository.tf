@@ -41,6 +41,8 @@ resource "github_repository" "this" {
       archive_on_destroy,
       # Deprecated
       ignore_vulnerability_alerts_during_read,
+      # Set by GitHub on repositories created from a template
+      template,
     ]
   }
 }
